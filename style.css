@@ -1,0 +1,307 @@
+body{
+    background-color: #f4f4f4;
+    font-family: Arial;
+    margin: 0;
+    padding: 20px;
+    font-size: larger;
+    text-align: center;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #f4f4f4;
+}
+nav{
+    position: relative;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0, 6);
+    align-items: center;
+    background: darkgray;
+    color: blue;
+    padding: 15px 40px;
+    border: 0.5px solid #ccc;
+    
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+nav ul li{
+    margin-left: 20px;
+}
+nav ul li a{
+    color: blue;
+    text-decoration: none;
+}
+.hero{
+    padding: 80px 20px;
+    background: #f4f4f4;
+}
+.about{
+    padding: 60px;
+    background: #f5f5f5;
+}
+.about-container{
+    display: flex;
+    align-items:center;
+    gap: 40px;
+}
+.about-image img{
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    
+}
+.about-text{
+    max-width: 600px;
+    text-align: left;
+}
+
+.about-text h2{
+     color: darkred;
+     font-size: 36px;
+     margin-bottom: 20px;
+    text-align: left;
+    }
+
+.about-text p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: #f4f4f4;
+    text-align: left;
+}
+
+.buttons{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    justify-content: center;
+}
+.shop-btn{
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.service-btn{
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    position: relative;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0, 6);
+}
+.shop-btn:hover{
+    background-color: #0056b3;
+}
+.service-btn:hover{
+    background-color: #21884a;
+}
+.contact{
+    padding: 60px 20px;
+    background: rgba(0, 0, 0, 0, 6);
+    margin: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+.contact h2{
+    color:#007BFF;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+.contact-items{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color:#007BFF;
+    font-size: 18px;
+    min-width: 150px;
+}
+.contact-item{
+    font-size: 24px;
+    color: darkred;
+}
+.top-bar{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px 20px;
+}
+.top-bar .btn{
+    padding: 8px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    background-color: #007BFF;
+    transition: 0.3s;
+}
+.top-bar .btn.signup-btn{
+    background-color: #28a745;
+}
+.top-bar .btn:hover{
+    opacity: 0.8;
+}
+.form-container{
+    max-width: 200px;
+    margin: 100px;
+    background: rgba(0, 0, 0, 0, 6);
+    border-radius: 10px;
+    color: #f4f4f4;
+    text-align: center;
+}
+form-container h2{
+    color: darkred;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+.form-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: #007BFF;
+    color: #f4f4f4;
+    cursor: pointer;
+}
+.form-container input[type="submit"]:hover{
+    background-color: #0056b3;
+}
+.form-container a {
+    color: blue;
+    text-decoration: none;
+}
+.form-container a:hover{
+    text-decoration: underline;
+}
+.form-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: larger;
+
+}
+.products{
+    padding:60px;
+}
+.products h1{
+    text-align: center;
+    color: red;
+    margin-bottom: 40px;
+}
+.category{
+    color: red;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+.product-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: stretch;
+}
+.product-card{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    flex-direction: column;
+    color: black;
+    justify-content: space-between;
+}
+.product-card img{
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+}
+.product-card button{
+    padding: 8px 12px;
+    margin: 5;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #007BFF;
+    color: #f4f4f4;
+}
+.product-card .Order{
+    background-color: #28a745;
+}
+.page-title{
+    text-align: center;
+    color: darkred;
+    font-size: 40px;
+    margin-top: 40px;
+}
+.services-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px ;
+    width: 90%;
+    margin: 40px;
+}
+.service-card{
+    background: #f4f4f4;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+.service-card h2{
+    color: blue;
+    margin-bottom: 15px;
+}
+.repair-images{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.repair-images img{
+    width: 130px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.service-btn{
+    padding: 10px 20px;
+    background: green;
+    color: #f5f5f5;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.service-btn:hover{
+    background: green;
+}
+
+
